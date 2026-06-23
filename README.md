@@ -1,4 +1,5 @@
 # quick_solar
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+ye App hai maine final year project kai lye banaya hai
+>>>>>>> 228a99f8ee3b265cdb545891f6a8fdb41e7b303d
