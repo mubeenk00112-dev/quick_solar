@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "524846205277",
+    "firebase_url": "https://quicksolar-7571d-default-rtdb.firebaseio.com",
+    "project_id": "quicksolar-7571d",
+    "storage_bucket": "quicksolar-7571d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524846205277:android:488b4504b1846a420080b4",
+        "android_client_info": {
+          "package_name": "com.quicksolar.quick_solar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVXK7xxciurHOSa6V-IGUAMgCB6JiYN8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
